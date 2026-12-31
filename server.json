@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.amitcis-droid/orelynx-mcp",
   "title": "OreLynx Mining Operations & Compliance",
-  "description": "OAuth 2.1 Remote MCP server for OreLynx: single-tenant FORCE RLS access to mining projects, sites, mineral rights, geochemical samples, lab requests, and governed corrective actions.",
-  "websiteUrl": "https://www.orelynx.com",
+  "description": "Manage mining projects, sites, mineral rights, samples, lab requests & actions in OreLynx.",
+  "websiteUrl": "https://www.orelynx.com/",
   "version": "1.0.0",
   "remotes": [
     {
